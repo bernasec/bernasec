@@ -10,7 +10,6 @@ In these days i am learning about python, C and Shell, here on github i go uploa
 <div>
   <a href = "mailto:b.florentinonovais@gamil.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/bernardo-florentino-7582482b0/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://bernasec.github.io/">Meu blog</a>
 </div>
 
-
+<a href="https://bernasec.github.io/">Meu blog</a>
