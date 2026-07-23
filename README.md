@@ -21,9 +21,9 @@ No momento estou estudando python e C, aqui no github irei colocar alguns projet
 
 Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cybersecurity, always learning and exploring hacking, pentesting, and offensive security. Right now I'm diving into Python, C and Shell — here on GitHub I'll be uploading some old projects and improving them as I learn more. My CTF write-ups, courses and certificates will be available on my blog.
 
-<div align="center">
-<a href="https://24.media.tumblr.com/445ad20f000baff4971335e7dbce1292/tumblr_mq50nfLfIV1s2actko1_500.gif" target="_blank">
-<img src="https://24.media.tumblr.com/445ad20f000baff4971335e7dbce1292/tumblr_mq50nfLfIV1s2actko1_500.gif" width="100%">
+<div align="center">  
+<a href="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" target="_blank">
+<img src="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" width="100%">
 </a>
 
 
