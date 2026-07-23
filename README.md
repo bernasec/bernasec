@@ -11,6 +11,9 @@
 <a href="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" target="_blank">
 <img src="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" width="100%">
 </a>
+</div>
+
+<div align="center">
 
 ## Sobre
 
@@ -26,11 +29,13 @@ No momento estou estudando python e C, aqui no github irei colocar alguns projet
 
 Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cybersecurity, always learning and exploring hacking, pentesting, and offensive security. Right now I'm diving into Python, C and Shell — here on GitHub I'll be uploading some old projects and improving them as I learn more. My CTF write-ups, courses and certificates will be available on my blog.
 
+</div>
+
 <a id="habilidades"></a>
 
-## Habilidades
-
 <div align="center">
+
+## Habilidades
 
 "Todas essas ferramentas e linguagens foram usadas com base na experiência que tive em CTFs e com projetos próprios para meu desenvolvimento profissional."
 
