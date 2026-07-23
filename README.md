@@ -63,8 +63,9 @@ Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cy
 
 <a id="socais"></a>
 
-## Sociais
 <div align="center">
+
+## Sociais
 
 <div>
   <a href = "mailto:b.florentinonovais@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
