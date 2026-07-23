@@ -7,6 +7,11 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=AVT323&size=17&pause=1000&color=CF0000&center=true&vCenter=true&random=true&lines=Analista+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentester+junior+junior+plus;Ferramentas+de+Seguran%C3%A7a">
 </div>
 
+<div align="center">  
+<a href="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" target="_blank">
+<img src="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" width="100%">
+</a>
+
 ## Sobre
 
 <img src="https://flagcdn.com/48x36/br.png" alt="Português" width="15">
@@ -20,12 +25,6 @@ No momento estou estudando python e C, aqui no github irei colocar alguns projet
 <img src="https://flagcdn.com/48x36/gb.png" alt="English" width="15">
 
 Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cybersecurity, always learning and exploring hacking, pentesting, and offensive security. Right now I'm diving into Python, C and Shell — here on GitHub I'll be uploading some old projects and improving them as I learn more. My CTF write-ups, courses and certificates will be available on my blog.
-
-<div align="center">  
-<a href="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" target="_blank">
-<img src="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" width="100%">
-</a>
-
 
 <a id="habilidades"></a>
 
