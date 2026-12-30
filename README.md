@@ -16,7 +16,7 @@ Atualmente trabalhando no projeto <a href="">Deltoides</a> em colaboração com 
 
 <a id="habilidades"></a>
 
-<div align="center">
+<div>
 
 ### Habilidades
 
@@ -51,7 +51,7 @@ Todas as ferramentas e linguagens foram usadas com base em experiências que tiv
 
 <a id="socais"></a>
 
-<div align="center">
+<div>
 
 ## Sociais
 
