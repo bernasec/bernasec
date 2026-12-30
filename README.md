@@ -1,7 +1,7 @@
 <a id = "inicio"></a>
 
 <a id="sobre"></a>
-<div align="center">
+<div>
 <img src="https://readme-typing-svg.herokuapp.com?font=AVT330&weight=100&pause=1000&color=FF0000&width=435&lines=Analista+de+Seguran%C3%A7a">
 </div>
 
