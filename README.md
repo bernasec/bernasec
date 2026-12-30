@@ -1,5 +1,4 @@
 <a id = "inicio"></a>
-  
 ## Sobre
 Escrevo sobre o que estou fazendo e desenvolvendo no meu blog, <a href="https://bernasec.github.io">aqui</a>
 
