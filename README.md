@@ -31,11 +31,6 @@ Todas as ferramentas e linguagens foram usadas com base em experiências que tiv
 <img src="https://img.shields.io/badge/-C-%2300599C?style=for-the-badge&logo=c&logoColor=white">
 <img src="https://img.shields.io/badge/-Shell%20Script-%234EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"> 
 </div>
-
-<br>
-
-**Ferramentas**
-<br>
 <div>
 <img src="https://img.shields.io/badge/-Linux-%23FCC624?style=for-the-badge&logo=linux&logoColor=black"> 
 <img src="https://img.shields.io/badge/-Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white"> 
