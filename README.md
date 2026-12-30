@@ -2,10 +2,11 @@
 
 <a id="sobre"></a>
 <div align="center">
-<img src="[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=AVT330&weight=100&pause=1000&color=FF0000&width=435&lines=Analista+de+Seguran%C3%A7a)](https://git.io/typing-svg)">
+<img src="https://readme-typing-svg.herokuapp.com?font=AVT330&weight=100&pause=1000&color=FF0000&width=435&lines=Analista+de+Seguran%C3%A7a">
 </div>
 
 <div>
+  
 ## Sobre
 Escrevo sobre o que estou fazendo e desenvolvendo no meu blog, <a href="https://bernasec.github.io">aqui</a>
 
@@ -17,7 +18,7 @@ Atualmente trabalhando no projeto <a href="">Deltoides</a> em colaboração com 
 
 <div align="center">
 
-## Habilidades
+### Habilidades
 
 Todas as ferramentas e linguagens foram usadas com base em experiências que tive em CTFs e projetos próprios.
 
