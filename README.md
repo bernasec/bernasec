@@ -23,9 +23,6 @@ Atualmente trabalhando no projeto <a href="">Deltoides</a> em colaboração com 
 Todas as ferramentas e linguagens foram usadas com base em experiências que tive em CTFs e projetos próprios.
 
 <br>
-
-**Programação**
-<br>
 <div> 
 <img src="https://img.shields.io/badge/-Python-%233776AB?style=for-the-badge&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/-C-%2300599C?style=for-the-badge&logo=c&logoColor=white">
