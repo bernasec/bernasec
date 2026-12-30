@@ -1,11 +1,4 @@
 <a id = "inicio"></a>
-
-<a id="sobre"></a>
-<div>
-<img src="https://readme-typing-svg.herokuapp.com?font=AVT330&weight=100&pause=1000&color=FF0000&width=435&lines=Analista+de+Seguran%C3%A7a">
-</div>
-
-<div>
   
 ## Sobre
 Escrevo sobre o que estou fazendo e desenvolvendo no meu blog, <a href="https://bernasec.github.io">aqui</a>
