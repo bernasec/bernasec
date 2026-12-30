@@ -1,35 +1,17 @@
 <a id = "inicio"></a>
 
-# <div align="center">Bernardo Florentino de Novais</div> 
-
 <a id="sobre"></a>
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=AVT323&size=17&pause=1000&color=CF0000&center=true&vCenter=true&random=true&lines=Analista+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentester+junior+junior+plus;Ferramentas+de+Seguran%C3%A7a">
+<img src="[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=AVT330&weight=100&pause=1000&color=FF0000&width=435&lines=Analista+de+Seguran%C3%A7a)](https://git.io/typing-svg)">
 </div>
 
-<div align="center">  
-<a href="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" target="_blank">
-<img src="https://media1.tenor.com/m/jk8uZuJqBbYAAAAC/edward-elric-isaque.gif" width="100%">
-</a>
-</div>
-
-<div align="center">
-
+<div>
 ## Sobre
+Escrevo sobre o que estou fazendo e desenvolvendo no meu blog, <a href="https://bernasec.github.io">aqui</a>
 
-<img src="https://flagcdn.com/48x36/br.png" alt="Português" width="15">
-
-Sou um estudante e entusiasta da área de Segurança da Informação/Cibersegurança, buscando entender mais sobre hacking e pentest e segurança em todas suas camadas.
-Focado em programação e desenvolvimento de ferramentas de segurança.
-No momento estou estudando python e C, aqui no github irei colocar alguns projetos antigos que ja fiz e com o tempo vou ir aprimorando eles com base no meu conhecimento. Meus write-ups de CTFs, cursos e certificados estarão disponíveis no meu blog.
+Atualmente trabalhando no projeto <a href="">Deltoides</a> em colaboração com <a href="https://github.com/mercado-log">Mercado</a>
 
 ---
-
-<img src="https://flagcdn.com/48x36/gb.png" alt="English" width="15">
-
-Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cybersecurity, always learning and exploring hacking, pentesting, and offensive security. Right now I'm diving into Python, C and Shell — here on GitHub I'll be uploading some old projects and improving them as I learn more. My CTF write-ups, courses and certificates will be available on my blog.
-
-</div>
 
 <a id="habilidades"></a>
 
@@ -37,7 +19,7 @@ Nice 2 meet u all! I'm Bernardo Florentino, a student of Information Security/Cy
 
 ## Habilidades
 
-"Todas essas ferramentas e linguagens foram usadas com base na experiência que tive em CTFs e com projetos próprios para meu desenvolvimento profissional."
+Todas as ferramentas e linguagens foram usadas com base em experiências que tive em CTFs e projetos próprios.
 
 <br>
 
